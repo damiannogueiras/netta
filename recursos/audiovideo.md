@@ -786,25 +786,24 @@ Cuando haya variaciones, la tabla de esta sección tendrá una fila por variaci�
 
 ### Clips que ya están en el libreto
 
-> **Ninguno está asignado, y no se puede llamar así todavía.** Lo que hay es **un clip descrito**
-> —el latido, que suena en la 01 y en la 11—, y **ninguna escena ha llegado a `revisada`**.
-> Su número **no se conoce**: se asigna al pasar la puerta, en orden de llegada, y como la 11 ya
-> no presupone trece clips por delante, hoy no hay forma de saber cuál será. Ver «La numeración».
+> **La 01 llegó a `revisada` el 2026-10-13 (primera por la puerta) y estrenó la
+> numeración: S-01–S-05 y M[01-02].** El registro vive en `guion/escenas/01-el-corazon/material.md`.
+> El resto de las escenas siguen sin número: se asigna al pasar la puerta, en orden de llegada.
+> Ver «La numeración».
 >
-> Por eso este fichero **no usa `S-01` ni `S-14` para hablar de él**: un número escrito antes de
-> tiempo es exactamente el error que la puerta viene a cortar. Se llama **«el latido»**, a secas,
-> sin número de escena, porque con la regla de «un clip es un sonido» no es de la 01 ni de la 11:
-> es de las dos. El `>> [S-nn]` desaparece del libreto (`AGENTS.md`, commit `bc74532`).
+> Por eso este fichero **ya no usa `S-14` para hablar del latido**: un número escrito antes de
+> tiempo es exactamente el error que la puerta viene a cortar. (`S-01` sí existe ahora, y es el
+> latido que abre —asignado por llegada, no por el ejemplo viejo.)
 
 | Nombre del clip | Tipo | Escena | Estado | Número | Qué se ve o se oye (texto del libreto) | Material | Cómo se hace en Live / TD | Cómo se lanza | Launch Mode |
 |---|---|---|---|---|---|---|---|---|---|
-| el latido | `S` | **01 y 11** | `boceto` | **sin asignar** | «un latido. Muy cerca, como si fuera dentro de un cuerpo» — **cinco**, porque el titiritero escucha cinco corazones. **Debajo de la música, con la música entrando casi con la escena**, en las dos | **sin decidir**: el latido sintetizado en MIDI (`latido-prueba`) o el bombo de «Avivas el fuego» | «El latido», abajo | — | — |
+| el latido (S-01) + sus cuatro variantes (S-02–S-05) | `S` | **01 (`revisada`)**; S-01 también en **11** (espejo, una sola fila) | `revisada` | **S-01–S-05** (detalle en `material.md` de la 01) | «un latido» que abre; «de niño», «techno», «pitido de parada» + «el latido que vuelve» (= S-01), «que se enamora». Cinco porque el titiritero escucha cinco corazones. **Debajo de la música**, en las dos | **de bombo** (autor, 2026-10-13). S-04 (pitido) a fabricar. Duda abierta: ¿el bombo de los stems KICK o fabricado? | Repeat en los cinco (+ Repitch en S-05), parada propia por clip, envío a `Dentro` salvo S-03/S-04 | panel | Repeat |
 
 > **Una fila, no dos.** El latido de la 01 y el de la 11 suenan igual —mismo archivo, misma
 > cadena, mismo ajuste— así que son **un** clip, y se lanza dos veces. Antes eran dos filas con dos
 > números, por la regla de la ocurrencia; esa regla ya no existe. La columna de escenas lleva
 > `01 y 11` y el número va una sola vez.
-| la pantalla de la 01 | `V` | 01 | `boceto` | **sin asignar** | el titiritero aparece desde un fade muy suave en la pantalla del lateral | **sin decidir** | — | — | — |
+| la pantalla de la 01 | luz, no clip | 01 | `revisada` | — (luz, sin número) | `** fade muy suave en la pantalla del lateral **` de entrada | — | — | — | — |
 | los niños proyectados | `V` | 02 | `boceto` | **sin asignar** | niños pintando, amasando, haciendo cosas | **sin decidir**: ¿se filma a niños ahora o son vídeos de archivo? | — | — | — |
 | la película que arde | `V` | 02 | `boceto` | **sin asignar** | el proyector echa humo, la cinta se quema, la imagen se degrada y la música se relentece | **sin decidir** — **no hay película**, así que el quemado es un efecto hecho en la red | — | — | — |
 | *Alicia* proyectada | `V` | 03 | `boceto` | **sin asignar** | el Sombrerero le dice a Alicia que perdió la muchedad | **sin decidir** — derechos de *Alicia* aparte de los de las voces | — | — | — |
@@ -877,16 +876,16 @@ una excepción. Se lo he dicho a Datos; con la regla de los dos mensajes no ha p
 ### La numeración
 
 **El número se asigna cuando la escena llega a `revisada`.** `AGENTS.md` (commit `86a26f5`).
-Ahora mismo **no hay ninguna escena en `revisada`**:
 
 | Escena | Estado |
 |---|---|
-| 01 El latido | `boceto` |
+| 01 Presentación | `revisada` (2026-10-13, primera por la puerta) |
 | 11 El fuego | `boceto` |
-| 02-10, 12 | `idea` |
+| 02-10, 12 | `idea` / `boceto` (ver escaleta) |
 
-Así que **ninguno de los clips tiene número.** No es que sean provisionales: es que los números
-no se conocen. Se asignan al pasar a `revisada`, en orden de llegada.
+**Primera numeración gastada: S-01–S-05 y M[01-02], todos de la 01.** El registro vive en
+`guion/escenas/01-el-corazon/material.md`, que es donde viven los números desde el 2026-10-02.
+Se asignan al pasar a `revisada`, en orden de llegada.
 
 - **El orden es el de llegada a `revisada`, no el de la obra.** Si la 12 se revisa antes que la
   05, la 12 se lleva los clips bajos y la 05 los altos, aunque en la obra la 05 suene antes. No
@@ -895,9 +894,9 @@ no se conocen. Se asignan al pasar a `revisada`, en orden de llegada.
 - **Una escena que vuelve a `boceto` no mueve los clips que ya tenía.** Si el efecto cambia, el
   viejo se marca `caído`, su número queda libre para siempre, y el nuevo coge el siguiente
   número libre.
-- **El `S-nn` solo vive en este fichero** (`AGENTS.md`, commit `bc74532`). En el libreto va el
-  nombre del sonido tal como lo oye el público. Así el número no puede desincronizarse: está en
-  un sitio.
+- **El `S-nn` vive en el `material.md` de su escena** (desde el 2026-10-02; antes vivía aquí).
+  En el libreto va el nombre del sonido tal como lo oye el público. Así el número no puede
+  desincronizarse: está en un sitio.
 - **`AGENTS.md` usa `S-01` y `S-14` en su ejemplo del latido.** Como ejemplo está bien, pero
   **los números concretos no se pueden saber hoy**, y un número escrito en un ejemplo es un
   número que la siguiente sesión copia. Y ahora están además **caducados por la regla del sonido**:
