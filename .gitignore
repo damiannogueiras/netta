@@ -1,6 +1,28 @@
-.env
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.trash/
+.DS_Store
+.obsidian/cache/
 
-# El audio del disco no entra en git: son 4,7 GB de WAV entre las nueve
-# mezclas y los 75 stems de «Avivas el fuego». Son material de trabajo, no
-# fuente, y se regeneran desde la sesión de mezcla.
-*.wav
+# Kimaki: base de datos de sesiones y logs locales
+/discord-sessions.db
+/discord-sessions.db-shm
+/discord-sessions.db-wal
+/kimaki.log
+
+# Secretos locales, si los usas
+.env
+.env.*
+!.env.example
+
+# Vídeo (pesado; decidir si versionar más adelante)
+video_bruto/
+video_edit/
+
+# Opencode (deps locales)
+.opencode/node_modules/
+
+# Artefactos Obsidian
+Sin nombre*/
