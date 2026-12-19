@@ -1,6 +1,7 @@
 ---
 description: Encargado del control de versiones y de GitHub de este repo. Úsalo para commitear, preparar un commit, revisar el estado del árbol, preparar un push, o proponer cambios y pendientes en GitHub (PR e issues). Stagea fichero a fichero, redacta el mensaje y pide confirmación antes de commitear, de hacer push y de escribir en GitHub. No edita ficheros del proyecto.
 mode: subagent
+model: anthropic/claude-sonnet-4-5
 temperature: 0.1
 color: info
 permission:

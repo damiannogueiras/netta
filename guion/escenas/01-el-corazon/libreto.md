@@ -1,9 +1,9 @@
-# 01. Entrada del titiritero
+# 01. Presentación
 
-> **Estado:** `boceto` — texto del autor, en revisión.
+> **Estado:** `revisada` (2026-10-13) — texto cerrado, no se toca.
 >
 > **Acto:** I — La caída
-> **Música:** «solo las guitarras, muy limpia y suave, con el latido debajo» (del «Avivas el fuego»)
+> **Música:** «todo menos las voces» (del «Avivas el fuego»), con el latido debajo
 
 ## Qué ocurre
 
@@ -35,14 +35,35 @@ el latido suena **dentro de un cuerpo**, que es lo que dice la implementación e
 
 ## Texto
 
-Se escucha el latido. Desde un fade muy suave en la pantalla en un lateral del escenario. Aparece en escena el titiritero. Suena de fondo «Avivas el fuego», instrumental, las guitarras, muy limpia y suave.
-Lleva un estetoscopio y se está escuchando su propio corazón.
-Se acerca al público y osculta a un niño, entonces el latido se escucha más vivo y divertido. El titiritero acompaña esto con gestos y expresiones de su cara.
+>> un latido
 
-Sigue buscando entre el público, va hacia un joven, lo osculta y empieza un latido tipo techno, con mucha marcha.
+** fade muy suave en la pantalla del lateral **
 
-Va a junto de otro y le pone el estetoscopio y al segundo compás empieza un pitido como cuando hay una parada cardíaca, el titiritero se asusta, le empieza a hacer reanimación cardiopulmonar y el latido vuelve a la normalidad. El titiritero se queda con el estetoscopio en la mano, y se va hacia el público, mientras suena la música de fondo.
-Va a junto de una chica y su corazón empieza lento y luego se acelera... el titiritero se hace el canchero ya que ella se enamoró...
+(Aparece en escena el titiritero. Lleva un estetoscopio y se está escuchando su propio corazón.)
+
+>> ♪ «todo menos las voces» (del «Avivas el fuego»)
+
+(Se acerca al público y osculta a un niño.)
+
+>> un latido de niño
+
+(El titiritero lo acompaña con gestos y expresiones de su cara. Sigue buscando entre el público, va hacia un joven, lo osculta.)
+
+>> un latido techno
+
+(Va junto a otra persona del público y le pone el estetoscopio.)
+
+>> un pitido de parada
+
+(El titiritero se asusta, le empieza a hacer reanimación cardiopulmonar.)
+
+>> el latido que vuelve
+
+(El titiritero se queda con el estetoscopio en la mano, y se va hacia el público, mientras suena la música de fondo. Va a junto de una chica.)
+
+>> un latido que se enamora
+
+(El titiritero se hace el canchero ya que ella se enamoró...)
 
 Titiritero: *¡El corazón! sonido de vida, cuando estamos en una ecografía, la primera vez de un embarazo... que nervios... el latido nos marca que todo va bien. Qué algo está creciendo. Hemos creado vida. Somos creativos. Hemos creado. ¿Es así de fácil crear?
 ¿Es fácil creer, crear, mostrar?*
@@ -53,21 +74,19 @@ En cambio, cuando somos niños estamos en una creatividad «per se». No hace fa
 
 ## TODO(preguntar)
 
-- **El texto no tiene marcas de sonido (`>>`) ni de luz (`**`).** Sin ellas no se sabe qué es
-  diálogo y qué es efecto, y la escena no puede pasar la puerta. Es lo primero a hacer cuando el
-  texto esté cerrado.
+- **Marcas `>>` y `**` puestas y nombradas (2026-10-13).** Siete sonidos, sin número: `>> un latido`, `>> ♪ «todo menos las voces» (del «Avivas el fuego»)`, `>> un latido de niño`, `>> un latido techno`, `>> un pitido de parada`, `>> el latido que vuelve`, `>> un latido que se enamora`; más `** fade **` de entrada.
+- **Material decidido por el autor (2026-10-13): música «todo menos las voces», latido de bombo, voz en vivo.** La variación del «Avivas el fuego» es la música tal cual sin voces; el latido se hace con bombo; el titiritero habla en vivo.
 - **Aquí ya no es «solo el corazón, nada más»**, así que el `AGENTS.md` y las sinopsis anteriores
   que lo dicen están desfasados. El espejo sobrevive, pero con otra forma: el mundo se **monta**
   alrededor del corazón aquí, y en la 11 ya está montado.
 - **Corrección ortográfica pasada (2026-09-29), solo a nivel de carácter.** Tildes, espacios,
   mayúsculas, signos y comillas a «» donde tocaba. La regla fue no insertar ni borrar palabras, y
-  estas se quedaron porque necesitan la tuya: «va a junto de **otro**» (¿otro niño u otro joven?),
+  estas se quedaron porque necesitan la tuya:
   «los adultos, hablamos» (la coma la he puesto yo; la construcción es tuya), «¿Mira ese que
   creativo es!» (capital arreglado, el resto es tuyo) y el «et» final de la 02 con una palabra cortada.
   En la 03 hay un «pantall» también cortado, a la mitad de una frase. Y en la 04, «empieza sonidos»,
   que parece que le falta el artículo.
-- **Título y fichero.** El texto decía `Introduccion` y ahora la escena es «Entrada del
-  titiritero». `TODO(preguntar)` el nombre definitivo.
+- **Título decidido (2026-10-13): «Presentación».**
 - **El material tiene que existir antes de que esta escena pase la puerta**, y son tres pistas, cinco
   versiones del latido, un vídeo de niños, uno de *Alicia*, un quemado y humo. Con eso, esta escena
   no llega a `revisada` pronto, y está bien que así sea.

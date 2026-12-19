@@ -89,7 +89,7 @@ es la primera vez que se puede volar.
 
 **Lo que se rompió, y la sentencia de que no vuelve.** El acto acaba con un empujón.
 
-#### 1. Entrada del titiritero — «Avivas el fuego»
+#### 1. Presentación — «Avivas el fuego»
 
 El titiritero entra con un **estetoscopio** y se está escuchando a sí mismo. Después se acerca al
 público y va escuchando corazones ajenos: el de un niño, que suena más vivo y divertido; el de un
@@ -398,12 +398,12 @@ nadie concreto. ¿Son archivo histórico, imágenes de stock, niños cualesquier
   qué tema sale el material, pero ya no que se oiga la pista. El libreto llevará el nombre de cada
   variación en palabras, no su código `M[tt-vv]`; como ninguna variación existe aún, no se reescribe
   nada hasta que cada escena llegue a `revisada`. Si la 11 sigue siendo «lo mismo» que la 01, y si la
-  03 y la 08 pueden tener sonidos construidos, sigue sin decidirse. Los números de pista antiguos
+  04 y la 08 pueden tener sonidos construidos, sigue sin decidirse. Los números de pista antiguos
   que queden por estos ficheros están caducados (permutación 2026-09-29) y no se renumeran: se
   sustituyen por nombres de construcción. Ver `guion/escaleta.md` y `recursos/audiovideo.md`.
 - **Las pistas que sobran o faltan.** El orden colocado usa ocho de las nueve pistas: Avivas
   (01, 11), Está bien (02, 11), Lo llaman vida (04), La Reina (06), La puerta (07), Ser artista
-  (08), Vuela (09) y Seica (10). **La escena 03 va sin música**, y la única pista libre es
+  (08), Vuela (09) y Seica (10). **La escena 04 va sin música**, y la única pista libre es
   «On s'en fout» (p. 03), que podría ser la de la escena 05. `investigacion/referencias.md` tiene
   la tracklist.
 - **El disco de la escena 08.** **Cerrado por el autor (2026-09-28):** la banda es Netta Rufina

@@ -1,6 +1,7 @@
 ---
 name: cerrar-escena
 description: Protocolo para llevar una escena del libreto hasta revisada y cerrada. Úsalo cuando el texto de una escena esté terminado y haya que darla por revisada —actualizar los sitios donde vive el estado, mandar a Ableton la lista de sonidos con las cinco cosas, y commitear— o cuando haya que corregir una escena ya revisada. No lo uses para escribir el texto: para eso se abre la escena.
+model: anthropic/claude-sonnet-4-5
 ---
 
 # Cerrar una escena

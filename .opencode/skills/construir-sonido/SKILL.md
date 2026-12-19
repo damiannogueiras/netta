@@ -1,6 +1,7 @@
 ---
 name: construir-sonido
 description: Procedimiento para construir UN clip de la obra —un efecto, un pitido, una variación de música, un vídeo— y asignarle su número. Úsalo cuando una escena ya está en `revisada` en `guion/escaleta.md` y toca construir su material, o cuando hay que corregir un clip que ya estaba construido. NO lo uses para escribir el texto de una escena, ni para decidir la arquitectura del Set, ni cuando la puerta está cerrada.
+model: anthropic/claude-sonnet-4-5
 ---
 
 # Construir un sonido

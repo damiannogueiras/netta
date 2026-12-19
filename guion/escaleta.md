@@ -5,7 +5,7 @@
 > **Estados:** `idea` → `boceto` → `revisada` → `cerrada`.
 > 
 > El libreto de cada escena
-> (`guion/libreto/NN-nombre.md`) se escribe **antes**: es lo que hace pasar a la escena por `idea`
+> (`guion/escenas/NN-nombre/libreto.md`) se escribe **antes**: es lo que hace pasar a la escena por `idea`
 > y `boceto`. `revisada` quiere decir que el texto está y ya no se toca.
 > **Doce escenas en tres actos (4 + 4 + 4).** 
 >
@@ -62,7 +62,7 @@ inestabilidad y el juego. Termina en otra cosa que en paz.
 
 | # | Escena | Qué ocurre | Música | Estado |
 |---|---|---|---|---|
-| 01 | Entrada del titiritero | El titiritero entra con un **estetoscopio** y se escucha a sí mismo. Luego se acerca al público y va escuchando corazones ajenos: el de un niño, el de un joven, **el de alguien a quien se le para y hay que reanimar**, el de una chica que se enamora. Y habla: el corazón es el primer acto de crear. | «Avivas el fuego» (p. 02), instrumental | `boceto` |
+| 01 | Presentación | El titiritero entra con un **estetoscopio** y se escucha a sí mismo. Luego se acerca al público y va escuchando corazones ajenos: el de un niño, el de un joven, **el de alguien a quien se le para y hay que reanimar**, el de una chica que se enamora. Y habla: el corazón es el primer acto de crear. | «todo menos las voces» (del «Avivas el fuego») | `revisada` |
 | 02 | Niños proyectados | Enciende el proyector y salen **niños pintando, amasando, haciendo cosas**. Habla de lo que se hacía de pequeños. **Entonces la película se quema** y el panic: ¿qué hice mal?, ¿lo que quiero está prohibido?, *soy malo*. Criar no es fácil. | «Está bien» (p. 05), **entra al empezar la proyección** | `boceto` |
 | 03 | La furgoneta | Se enciende un foco y muestra la furgoneta, con un aguacatero enorme detrás. Se abre el portón trasero y se van introduciendo los miedos y las inseguridades, a la vista. Ya empieza «Lo llaman vida». Vigo en perspectiva, figuras planas: la voz arranca y la furgoneta recorre las siluetas; al final de la fila, frenazo, rebobinado de casete, vuelve atrás marcha atrás. El loop se repite **hasta tres veces**. Entonces el agobio: se apagan las luces de la ciudad, todo va a ir mal, figuras y vídeos abstractos. Transición de «glitch» (luces + sonido) que entrega a la 04. El contenedor (la basura) sigue sin escribir; el cartel se elimina. | «Lo llaman vida» (p. 07) | `boceto` — arranque, loop y agobio escritos |
 | 04 | El Sombrerero | Por el glitch irrumpe **el profesor**, misterioso y solemne: gira la pantalla, aparece un **televisor vintage** y cambia de canales hasta el Sombrerero y Alicia. El titiritero no está hasta el final. La mención, las siluetas y la carga se caen (ya se hicieron en la 03); la muchedad queda para después. Al terminar el diálogo: glitch, desaparece el profesor, aparece el titiritero, foco a la furgoneta. **El aviador la lleva al mundo fantástico** (cómo, por determinar): la furgoneta se vuelve angulosa, morada, aire *Yellow Submarine*; Vigo se aplana y suben árboles fantasiosos y áridos. **Fin del primer acto.** | **Ninguna del disco:** el audio es el de la película | `boceto` — dictado (profesor, zapping y cierre) |
@@ -97,7 +97,7 @@ escena: 01    02    03    04    05    06    07    08    09    10    11    12
 pista:  02    05    07    —     03    04    08    01    06    09    02    05
 ```
 
-- La 03 no usa disco: suena un **audio de diálogo** entre el Sombrerero y Alicia, y es la única
+- La 04 no usa disco: suena un **audio de diálogo** entre el Sombrerero y Alicia, y es la única
   vez que en la obra no hay música. Llega justo donde está la sentencia.
 - Las **nueve pistas** quedan colocadas: la p. 02 abre y cierra (01, 11), la p. 05 abre y cierra
   (02, 12).
@@ -139,8 +139,7 @@ pista:  02    05    07    —     03    04    08    01    06    09    02    05
 >
 > **Qué construcción pide cada escena, en palabras del autor:**
 >
-> - 01 — «solo las guitarras, muy limpia y suave, con el latido debajo» (del «Avivas el fuego»). La
->   única decidida; ya escrita en la cabecera del libreto.
+> - 01 — «todo menos las voces» (del «Avivas el fuego»): la música tal cual, sin voces, con el latido de bombo debajo. Decidido por el autor el 2026-10-13; ya escrito en la cabecera del libreto y en la fila de la escena.
 > - 02 — «Está bien» entra al empezar la proyección. `TODO(preguntar)` qué partes: ¿la voz? ¿qué
 >   instrumentos? ¿cambia cuando arde la película?
 > - 03 — sin disco (audio de película). Sin construcción pedida; abierta la pregunta de si puede
@@ -161,24 +160,23 @@ pista:  02    05    07    —     03    04    08    01    06    09    02    05
 - **Doce escenas, tres actos de 4 + 4 + 4.** Decidido por el autor el 2026-09-28: el primer acto
   son la entrada del titiritero, los niños proyectados, el Sombrerero y la furgoneta. **El reparto de
   actos no se toca.**
-- **Cuatro escenas tienen texto**, todas en `boceto` y todas del autor: `01-el-corazon.md`,
-  `02-ninos-proyectados.md`, `03-la-furgoneta.md` (arranque, loop ×3 y agobio; contenedor sin
-  escribir) y `04-el-sombrerero.md` (tres frases + dictado: profesor, televisor vintage, cierre con el
-  aviador). La 05 vuelve a `idea`.
+- **La 01 está en `revisada` (2026-10-13): título «Presentación», siete sonidos nombrados, material decidido (música sin voces, latido de bombo, voz en vivo).** Las demás con texto siguen en `boceto`: 02, 03 (arranque, loop ×3 y agobio; contenedor sin
+  escribir), 04 (tres frases + dictado: profesor, televisor vintage, cierre con el
+  aviador) y 11. Todas del autor.
 - **La 03 y la 04 cambiaron de orden (2026-09-29).** La furgoneta va ahora tercera y el Sombrerero
   cuarto y cerrando el acto. Los ficheros se renombraron para que el número siga siendo el orden
   (`03-la-furgoneta.md`, `04-el-sombrerero.md`); nada estaba en `revisada` ni tenía clips, así que no
   se rompió nada. Excepción a la regla de no renumerar, ordenada por el autor: queda anotada para
   Datos (`AGENTS.md`).
-- **El mapa de las nueve pistas sigue entero**, incluido que la 03 es la única escena sin música del
+- **El mapa de las nueve pistas sigue entero**, incluido que la 04 es la única escena sin música del
   disco. La 1 lleva tres pistas seguidas: p. 02, luego p. 05 al empezar la proyección, luego p. 07.
 - **Las 08 a 12 conservan su tema**, y la 11 sigue en `boceto`.
-- Sin escenas `revisada` y sin escenas cerradas.
+- **Una escena `revisada`: la 01 (2026-10-13).** Sin escenas cerradas.
 - **El texto del narrador no existe** fuera del primer acto. En la 1 el titiritero habla largo, y la
   ficha dice que el narrador habla en frases muy cortas: son dos registros distintos, o la ficha se
   equivoca.   `TODO(preguntar)` Ver `recursos/fichas.md`.
 - Cada escena necesita decidir sus títeres, su manipulación y su momento musical, y **sus clips
-  nombrados** (`>>`), que hoy no hay en ningún fichero: el autor escribe la prosa sin marcas de sonido
+  nombrados** (`>>`): la 01 ya los tiene (siete sonidos); las demás siguen con prosa sin marcas de sonido
   ni de luz.
 - **05 y 06 tienen tema pero no construcción.** Falta decidir qué se ve en ellas. (La 05 tuvo el
   loop unas horas por una confusión al dictar: era de la 04.)
@@ -278,10 +276,10 @@ pista:  02    05    07    —     03    04    08    01    06    09    02    05
   actuales se quedan como puntero al tema hasta que cada escena llegue a la puerta.
 - **La 11 y el espejo con la 01.** Si lo que suena no es la pista, las dos escenas siguen sonando al
   mismo material pero distinto resultado. ¿Sigue siendo lo mismo? La 11 además está aparcada.
-- **La 03 y la 08.** La 03 sigue siendo la única escena sin música del disco, y la 08 es un silencio.
+- **La 04 y la 08.** La 04 sigue siendo la única escena sin música del disco, y la 08 es un silencio.
   Con la banda sonora siendo construcción, eso deja de ser un hueco: ¿pueden construirse sonidos para
   ellas?
-- **Origen de las imágenes.** Las escenas 03, 08, 09, 10 y 11 usan material existente (el vídeo
+- **Origen de las imágenes.** Las escenas 04, 08, 09, 10 y 11 usan material existente (el vídeo
   de «Avivas el fuego», *Alicia* de Tim Burton, la luna de Méliès, el nido real, el bosque
   gallego, el videoclip). La 01 ya no usa material existente: está vacía. De dónde sale y si se puede usar está sin resolver; inventariado en
   `investigacion/referencias.md`. Afecta a `recursos/produccion.md`.

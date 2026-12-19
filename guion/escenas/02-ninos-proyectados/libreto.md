@@ -35,7 +35,9 @@ lo que la obra cuenta.
 
 ## Texto
 
-El titiritero enciende un proyector de 8 mm y se empiezan a proyectar imágenes de niños, pintando, amasando, et
+>> proyector arrancando: *clack* mecánico, zumbido de lámpara, haz de luz
+
+El titiritero enciende un proyector de 8 mm —un proyector de vídeo disfrazado— y la primera imagen es **un niño solo, de espaldas, frente a un folio en blanco**. No pinta: espera. Luego entran los demás, pintando, amasando, haciendo cosas.
 
 Titiritero: *De pequeños inventamos canciones, las cambiamos, hacemos escultura, pintura, piruetas, inventamos personajes, nos vestimos como nos apetece (los adultos le llamamos disfrazarse), pero un niño no se disfraza se viste como quiere, llamarle disfraz es ridiculizar los gustos. Y lo de bailar, de niños todos sabíamos bailar, todos sabíamos pintar, todos sabíamos cantar...*
 
